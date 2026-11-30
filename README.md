@@ -1,182 +1,61 @@
-## About the Project
-
 <p align="center">
+  <img src="assets/banner.png" alt="NEXORA Banner" width="100%">
+</p>
 
-<a href="https://github.com/ISBANDURAHUMAN-R/NEXORA/actions"><img src="https://github.com/ISBANDURAHUMAN-R/NEXORA/actions/workflows/ci.yml/badge.svg" alt="CI"></a>   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">   <img src="https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white" alt="FastAPI">   <img src="https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs&logoColor=white" alt="Next.js 14">
+# ◈ NEXORA — Skill Tree & Personal Growth Engine
 
-✴︎ About
+[![CI](https://github.com/ISBANDURAHUMAN-R/NEXORA/actions/workflows/ci.yml/badge.svg)](https://github.com/ISBANDURAHUMAN-R/NEXORA/actions)
 
-*Provide a concise project description.*
-
-▣ Project Structure
-
-```text
-*No explicit structure section.*
-```
-
-❖ Key Features
-
-*List features here.*
-
-➵ Quick Start
-
-*Fast start instructions.*
-
-⌘ REST API
-
-*Document endpoints.*
-
-⬢ Technologies Used
-
-*List tech.*
-
-➴ System Architecture
-
-```mermaid
-flowchart TD
-    User["User Study\nActivity\n/<br/>Habit\\nnCompletion"] --> API["FastAPI\nBackend<br/>\n(Pydantic\nv2 +\nSQLite)"]
-    API --> XP["Deterministic\nXP<br/\n>Engine\n(Quadratic)"]
-    API --> Graph["Competency\nGraph\n&<br/>Prerequis\nite\nValidator"]
-    XP --> Level["Level\nProgression\n&<br/>Str\neak\nAnalytics"]
-    Graph --> Unlocks["Node\nUnlocking\n&<br/>Propa\ngation"]
-    Level --> DB[("SQLAlchemy\n2.0<br/>\nPersistence")]
-    Unlocks --> DB
-    DB --> UI["Next.js\n14\nRouter<br/>+\nTailwind\nCanvas"]
-```
-
-```mermaid
-flowchart LR
-    Start["Launch\nBackend\n&<br/>Fronten\nd\nServers"] --> Seed["Initialize\nSQLite<br\n/>& Seed\nSkill Nodes"]
-    Seed --> Log["Log\nStudy\nSession<br/>or\nHabit\nAction"]
-    Log --> Calc["Compute\nQuadratic\nXP<br/>&\nDifficulty\nBonus"]
-    Calc --> Check["Validate\nNode<br/>Pr\nerequisites\n"]
-    Check --> Render["Update\nSkill\nTree<br/>&\nAnalytics\nCharts"]
-```
-
-```mermaid
-flowchart TD
-    User["User Study Activity\n/<br/>Habit\nCompletion"] --> API["FastAPI\nBackend<br/>(Pydantic\nv2 + SQLite)"]
-    API --> XP["Deterministic\nXP<br/>Engine\n(Quadratic)"]
-    API --> Graph["Competency Graph\n&<br/>Prerequisite\nValidator"]
-    XP --> Level["Level Progression\n&<br/>Streak\nAnalytics"]
-    Graph --> Unlocks["Node Unlocking\n&<br/>Propagation"]
-    Level --> DB[("SQLAlchemy\n2.0<br/>Persistence")]
-    Unlocks --> DB
-    DB --> UI["Next.js 14\nRouter<br/>+ Tailwind\nCanvas"]
-```
-
-```mermaid
-flowchart LR
-    Start["Launch Backend\n&<br/>Frontend\nServers"] --> Seed["Initialize\nSQLite<br/>& Seed\nSkill Nodes"]
-    Seed --> Log["Log Study\nSession<br/>or Habit\nAction"]
-    Log --> Calc["Compute Quadratic\nXP<br/>& Difficulty\nBonus"]
-    Calc --> Check["Validate\nNode<br/>Prerequisites\n"]
-    Check --> Render["Update Skill\nTree<br/>& Analytics\nCharts"]
-```
-
-⟡ Requirements
-
-*Specify requirements.*
-
-▲ Installation
-
-*Installation steps.*
-
-※ Developer
-
-**Isbandu Rahuman R.**
-
-## About The Project
-
+## ◆ About the Project
 NEXORA is a web application that organizes learning activities, habits, and self-development into an interactive RPG-style skill tree. Instead of simple task lists, it structures progression across interconnected competency nodes with prerequisite dependencies and deterministic XP leveling mechanics.
 
-## System Architecture
-
 ```mermaid
 flowchart TD
-    User["User Study Activity /<br/>Habit Completion"] --> API["FastAPI Backend<br/>(Pydantic v2 + SQLite)"]
-    API --> XP["Deterministic XP<br/>Engine (Quadratic)"]
-    API --> Graph["Competency Graph &<br/>Prerequisite Validator"]
-    XP --> Level["Level Progression &<br/>Streak Analytics"]
-    Graph --> Unlocks["Node Unlocking &<br/>Propagation"]
-    Level --> DB[("SQLAlchemy 2.0<br/>Persistence")]
+    User["&nbsp; User Study Activity / &nbsp;<br/>&nbsp; Habit Completion &nbsp;"] --> API["&nbsp; FastAPI Backend &nbsp;<br/>&nbsp; (Pydantic v2 + SQLite) &nbsp;"]
+    API --> XP["&nbsp; Deterministic XP &nbsp;<br/>&nbsp; Engine (Quadratic) &nbsp;"]
+    API --> Graph["&nbsp; Competency Graph &amp; &nbsp;<br/>&nbsp; Prerequisite Validator &nbsp;"]
+    XP --> Level["&nbsp; Level Progression &nbsp;<br/>&nbsp; &amp; Streak Analytics &nbsp;"]
+    Graph --> Unlocks["&nbsp; Node Unlocking &amp; &nbsp;<br/>&nbsp; Propagation &nbsp;"]
+    Level --> DB[("&nbsp; SQLAlchemy 2.0 &nbsp;<br/>&nbsp; Persistence &nbsp;")]
     Unlocks --> DB
-    DB --> UI["Next.js 14 Router<br/>+ Tailwind Canvas"]
+    DB --> UI["&nbsp; Next.js 14 App Router &nbsp;<br/>&nbsp; + Tailwind Canvas &nbsp;"]
 ```
 
-## Workflow / Execution Flow
+## ❖ Key Features
+- Interactive visual skill tree canvas with pan, zoom, and dynamic status indicators.
+- Deterministic XP and leveling engine with quadratic leveling curves and difficulty multipliers.
+- Session logging module recording study duration, activity notes, and earned experience.
+- Rule-based recommendation engine evaluating prerequisite readiness without external AI APIs.
+- Analytics dashboard featuring XP growth trajectories and weekly learning distribution charts.
 
-```mermaid
-flowchart LR
-    Start["Launch Backend &<br/>Frontend Servers"] --> Seed["Initialize SQLite<br/>& Seed Skill Nodes"]
-    Seed --> Log["Log Study Session<br/>or Habit Action"]
-    Log --> Calc["Compute Quadratic XP<br/>& Difficulty Bonus"]
-    Calc --> Check["Validate Node<br/>Prerequisites"]
-    Check --> Render["Update Skill Tree<br/>& Analytics Charts"]
-```
+## ⬢ Technologies Used
+- Python 3.10+
+- FastAPI & Pydantic v2
+- SQLAlchemy 2.0 & SQLite
+- Next.js 14 (App Router)
+- React 18 & TypeScript
+- Tailwind CSS
+- Recharts & Lucide React
 
-## Setup
+## § Requirements
+- Python 3.10 or higher
+- Node.js 18 or higher
 
+## ▲ Installation & Execution
 ```bash
-
-## 1. Backend Setup
-
+# 1. Start Backend
 cd backend
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-
-## 2. Frontend Setup
-
-cd ../frontend
-npm install
-```
-
-## Usage
-
-```bash
-
-## 1. Start Backend (From Backend/)
-
 uvicorn main:app --reload --port 8000
 
-## 2. Start Frontend (From Frontend/)
-
+# 2. Start Frontend
+cd ../frontend
+npm install
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser to access the skill tree dashboard.
-
-## Testing
-
-```bash
-
-## Verify Python Backend Syntax Compilation (Matches Ci)
-
-python -m compileall backend
-
-## Lint Frontend
-
-cd frontend
-npm run lint
-```
-
-## Future Improvements
-
-- Multi-user authentication and cloud database sync.
-- Exportable skill tree templates and JSON import/export.
-- Customizable XP curves and streak freeze mechanics.
-
-## Contribution
-
-Contributions are welcome. Fork the repository, create a feature branch, commit your changes, and open a pull request.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
-## Developer / Credits
-
-Developer: Isbandu Rahuman R.  
+## ※ Developer
+Developer: ISBANDU RAHUMAN R  
 GitHub: https://github.com/ISBANDURAHUMAN-R
-
