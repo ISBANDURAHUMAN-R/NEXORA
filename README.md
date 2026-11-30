@@ -11,50 +11,16 @@
 ▣ Project Structure
 
 ```text
-```text
-NEXORA/
-├── .github/
-│   └── workflows/
-├── assets/
-│   └── banner.png
-├── backend/
-│   ├── services/
-│   ├── database.py
-│   ├── main.py
-│   ├── models.py
-│   ├── requirements.txt
-│   ├── schemas.py
-│   └── seed.py
-├── frontend/
-│   ├── app/
-│   ├── components/
-│   ├── hooks/
-│   ├── lib/
-│   ├── next-env.d.ts
-│   ├── next.config.mjs
-│   ├── package-lock.json
-│   ├── package.json
-│   ├── postcss.config.mjs
-│   ├── tailwind.config.ts
-│   └── tsconfig.json
-├── .env.example
-├── .gitignore
-├── LICENSE
-└── README.md
-```
+*No explicit structure section.*
 ```
 
 ❖ Key Features
 
-- Interactive visual skill tree canvas with pan, zoom, and dynamic status indicators.
-- Deterministic XP and leveling engine with quadratic leveling curves and difficulty multipliers.
-- Session logging module recording study duration, activity notes, and earned experience.
-- Rule-based recommendation engine evaluating prerequisite readiness without external AI APIs.
-- Analytics dashboard featuring XP growth trajectories and weekly learning distribution charts.
+*List features here.*
 
 ➵ Quick Start
 
-
+*Fast start instructions.*
 
 ⌘ REST API
 
@@ -62,11 +28,30 @@ NEXORA/
 
 ⬢ Technologies Used
 
-- **Backend:** Python 3.10+, FastAPI, Pydantic v2, SQLAlchemy 2.0, SQLite
-- **Frontend:** Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS
-- **Visualization & Icons:** Recharts, Lucide React
+*List tech.*
 
 ➴ System Architecture
+
+```mermaid
+flowchart TD
+    User["User Study\nActivity\n/<br/>Habit\\nnCompletion"] --> API["FastAPI\nBackend<br/>\n(Pydantic\nv2 +\nSQLite)"]
+    API --> XP["Deterministic\nXP<br/\n>Engine\n(Quadratic)"]
+    API --> Graph["Competency\nGraph\n&<br/>Prerequis\nite\nValidator"]
+    XP --> Level["Level\nProgression\n&<br/>Str\neak\nAnalytics"]
+    Graph --> Unlocks["Node\nUnlocking\n&<br/>Propa\ngation"]
+    Level --> DB[("SQLAlchemy\n2.0<br/>\nPersistence")]
+    Unlocks --> DB
+    DB --> UI["Next.js\n14\nRouter<br/>+\nTailwind\nCanvas"]
+```
+
+```mermaid
+flowchart LR
+    Start["Launch\nBackend\n&<br/>Fronten\nd\nServers"] --> Seed["Initialize\nSQLite<br\n/>& Seed\nSkill Nodes"]
+    Seed --> Log["Log\nStudy\nSession<br/>or\nHabit\nAction"]
+    Log --> Calc["Compute\nQuadratic\nXP<br/>&\nDifficulty\nBonus"]
+    Calc --> Check["Validate\nNode<br/>Pr\nerequisites\n"]
+    Check --> Render["Update\nSkill\nTree<br/>&\nAnalytics\nCharts"]
+```
 
 ```mermaid
 flowchart TD
@@ -91,12 +76,11 @@ flowchart LR
 
 ⟡ Requirements
 
-- Python 3.10 or higher
-- Node.js 18 or higher
+*Specify requirements.*
 
 ▲ Installation
 
-
+*Installation steps.*
 
 ※ Developer
 
